@@ -29,6 +29,6 @@ Staff, educators, and adults working in classrooms or other high-signal environm
 Read the full brief via the DOI link below.
 
 ## Citation
-DOI: (add after Zenodo upload)
+DOI: https://doi.org/10.5281/zenodo.19393420
 
 PDF available via DOI link.
